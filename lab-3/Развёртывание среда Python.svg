@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="742" height="260" viewBox="0 0 742 260" role="img">
+<title>Диаграмма развёртывания — среда Python</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -31)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<rect x="28" y="66" width="672" height="197" rx="0" fill="white"/>
+<polyline points="28,66 39,55 711,55 700,66" fill="none"/>
+<polyline points="711,55 711,252 700,263" fill="none"/>
+<rect x="62" y="143" width="199" height="92" rx="0" fill="white"/>
+<polyline points="62,143 73,132 272,132 261,143" fill="none"/>
+<polyline points="272,132 272,224 261,235" fill="none"/>
+<rect x="462" y="143" width="202" height="92" rx="0" fill="white"/>
+<polyline points="462,143 473,132 675,132 664,143" fill="none"/>
+<polyline points="675,132 675,224 664,235" fill="none"/>
+<polyline points="272,180 462,180" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<text x="364.0" y="84.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«device»</text>
+<text x="364.0" y="107.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Компьютер студента</text>
+<text x="161.5" y="161.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«executionEnvironment»</text>
+<text x="161.5" y="184.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">PyCharm</text>
+<text x="563.0" y="161.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«executionEnvironment»</text>
+<text x="563.0" y="184.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Python из Anaconda</text>
+<text x="373" y="163.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">использует</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="755" height="192" viewBox="0 0 755 192" role="img">
+<title>Диаграмма классов — удвоение числа</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<rect x="27" y="25" width="298" height="142" rx="0" fill="white"/>
+<polyline points="27,62 325,62" fill="none"/>
+<polyline points="27,90 325,90" fill="none"/>
+<rect x="431" y="25" width="298" height="122" rx="0" fill="white"/>
+<polyline points="431,62 729,62" fill="none"/>
+<polyline points="325,78 431,78" fill="none" marker-end="url(#arrow)"/>
+<text x="176" y="43.0" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="bold" stroke="none">NumberForm</text>
+<text x="40" y="77.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ doubler: Doubler</text>
+<text x="40" y="107.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ __init__()</text>
+<text x="40" y="127.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ read_number(): float</text>
+<text x="40" y="147.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ submit(): None</text>
+<text x="580" y="43.0" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="bold" stroke="none">Doubler</text>
+<text x="444" y="79.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ process(number: float): str</text>
+<text x="444" y="99.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ is_zero(number: float): bool</text>
+<text x="444" y="119.0" text-anchor="start" dominant-baseline="central" font-size="14" stroke="none">+ double(number: float): float</text>
+<text x="377" y="66.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">doubler</text>
+<text x="416" y="91.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">1</text>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1146" height="566" viewBox="0 0 1146 566" role="img">
+<title>ДВИ — удвоение числа, версия 2</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -59)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<circle cx="76" cy="236" r="8" fill="white"/>
+<polyline points="76,244 76,275" fill="none"/>
+<polyline points="62,254 90,254" fill="none"/>
+<polyline points="63,292 76,275 89,292" fill="none"/>
+<polyline points="90,254 193,254" fill="none"/>
+<polyline points="343.32,221.48 533,110" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="657" cy="110" rx="124.0" ry="26.5" fill="white"/>
+<polyline points="365.19,230.68 533,180" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="657" cy="180" rx="124.0" ry="26.5" fill="white"/>
+<polyline points="382.93,252.45 533,250" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="657" cy="250" rx="124.0" ry="26.5" fill="white"/>
+<polyline points="368.02,275.56 533,320" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="657" cy="320" rx="124.0" ry="26.5" fill="white"/>
+<polyline points="345.41,285.87 533,390" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="657" cy="390" rx="124.0" ry="26.5" fill="white"/>
+<polyline points="534,460 330.68,289.74" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="534,550 319.38,291.76" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="755.61,443.56 861,426" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="759.76,475.11 861,490" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="780,550 861,550" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="288" cy="254" rx="95.0" ry="40.0" fill="white"/>
+<ellipse cx="657" cy="460" rx="123.0" ry="27.5" fill="white"/>
+<ellipse cx="657" cy="550" rx="123.0" ry="27.5" fill="white"/>
+<ellipse cx="981" cy="426" rx="120.0" ry="27.0" fill="white"/>
+<ellipse cx="981" cy="490" rx="120.0" ry="27.0" fill="white"/>
+<ellipse cx="981" cy="550" rx="120.0" ry="27.0" fill="white"/>
+<text x="76" y="309.0" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Пользователь</text>
+<text x="463" y="140.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="657" y="110.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Ввести число</text>
+<text x="463" y="190.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="657" y="180.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Передать число</text>
+<text x="463" y="240.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="657" y="250.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Получить число</text>
+<text x="463" y="290.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="657" y="320.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Проверить число на ноль</text>
+<text x="463" y="340.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="657" y="390.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Показать ответ</text>
+<text x="433" y="391.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«extend» [число ≠ 0]</text>
+<text x="445" y="471.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«extend» [число = 0]</text>
+<text x="820" y="420.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="820" y="499.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="821" y="535.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="288" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Обработать число</text>
+<text x="657" y="451.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Обработать</text>
+<text x="657" y="469.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">ненулевое число</text>
+<text x="657" y="550.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Обработать ноль</text>
+<text x="981" y="426.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Удвоить число</text>
+<text x="981" y="490.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Вернуть результат</text>
+<text x="981" y="550.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Вернуть сообщение о нуле</text>
+</g>
+</svg>

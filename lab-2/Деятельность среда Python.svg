@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="641" viewBox="0 0 550 641" role="img">
+<title>Диаграмма деятельности — настройка Python</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -30)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<polyline points="382,54 382,642" fill="none"/>
+<polyline points="28,88 522,88" fill="none"/>
+<circle cx="204" cy="110" r="7" fill="#222"/>
+<polyline points="204,117 204,137" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="137" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,184 204,209" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="209" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,256 204,281" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="281" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,328 204,353" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="353" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,400 204,425" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="425" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,472 204,497" fill="none" marker-end="url(#arrow)"/>
+<rect x="71" y="497" width="266" height="47" rx="10" fill="white"/>
+<polyline points="204,544 204,558 389,558" fill="none" marker-end="url(#arrow)"/>
+<rect x="389" y="532" width="125" height="52" rx="10" fill="white"/>
+<polyline points="452,584 452,611" fill="none" marker-end="url(#arrow)"/>
+<circle cx="452" cy="621" r="10" fill="white"/>
+<circle cx="452" cy="621" r="6" fill="#222"/>
+<text x="204" y="71.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Студент</text>
+<text x="452" y="71.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Преподаватель</text>
+<text x="204.0" y="160.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Установить Anaconda</text>
+<text x="204.0" y="232.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Установить PyCharm</text>
+<text x="204.0" y="304.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Создать проект</text>
+<text x="204.0" y="367.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Выбрать интерпретатор</text>
+<text x="204.0" y="385.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">из Anaconda</text>
+<text x="204.0" y="448.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Проверить Python в консоли</text>
+<text x="204.0" y="520.5" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Предъявить результат</text>
+<text x="451.5" y="549.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Проверить</text>
+<text x="451.5" y="567.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">работу</text>
+</g>
+</svg>

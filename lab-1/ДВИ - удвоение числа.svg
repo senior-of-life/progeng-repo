@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="855" height="339" viewBox="0 0 855 339" role="img">
+<title>ДВИ — удвоение числа</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -67)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<circle cx="82" cy="187" r="8" fill="white"/>
+<polyline points="82,195 82,226" fill="none"/>
+<polyline points="68,205 96,205" fill="none"/>
+<polyline points="69,243 82,226 95,243" fill="none"/>
+<polyline points="97,205 222,205" fill="none"/>
+<polyline points="388.47,180.29 560,121" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="412.0,205.0 560,205" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="560,282 391.08,228.47" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<polyline points="560,352 368.91,236.41" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="317" cy="205" rx="95.0" ry="37.5" fill="white"/>
+<ellipse cx="692" cy="121" rx="132.0" ry="30.0" fill="white"/>
+<ellipse cx="692" cy="205" rx="132.0" ry="30.0" fill="white"/>
+<ellipse cx="692" cy="282" rx="132.0" ry="30.0" fill="white"/>
+<ellipse cx="692" cy="352" rx="132.0" ry="30.0" fill="white"/>
+<text x="82" y="260.0" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Пользователь</text>
+<text x="490" y="132.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="490" y="190.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="490" y="248.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«extend» [число ≠ 0]</text>
+<text x="490" y="322.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«extend» [число = 0]</text>
+<text x="317" y="205.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Обработать число</text>
+<text x="692" y="121.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Ввести число</text>
+<text x="692" y="205.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Показать ответ</text>
+<text x="692" y="282.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Удвоить число</text>
+<text x="692" y="343.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Подготовить сообщение</text>
+<text x="692" y="361.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">о нуле</text>
+</g>
+</svg>

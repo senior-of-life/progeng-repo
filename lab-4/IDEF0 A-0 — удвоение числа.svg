@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="417" viewBox="0 0 920 417" role="img">
+<title>IDEF0 — удвоение числа</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -28)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<rect x="324" y="186" width="268" height="104" rx="0" fill="white"/>
+<polyline points="24,238 324,238" fill="none" marker-end="url(#filled)"/>
+<polyline points="458,52 458,186" fill="none" marker-end="url(#filled)"/>
+<polyline points="592,238 896,238" fill="none" marker-end="url(#filled)"/>
+<polyline points="458,417 458,290" fill="none" marker-end="url(#filled)"/>
+<text x="458" y="237.0" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="bold" stroke="none">Обработать число</text>
+<text x="571" y="273.0" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">0</text>
+<text x="171" y="225.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Число из поля ввода</text>
+<text x="603" y="103.5" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Правила обработки</text>
+<text x="603" y="120.5" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">(x = 0 → сообщение, x ≠ 0 → 2x)</text>
+<text x="744" y="203.5" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Удвоенное число</text>
+<text x="744" y="220.5" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">или сообщение о нуле</text>
+<text x="583" y="351.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Программа Python с Tkinter</text>
+<text x="40" y="400.0" text-anchor="start" dominant-baseline="central" font-size="15" font-weight="bold" stroke="none">A-0</text>
+</g>
+</svg>

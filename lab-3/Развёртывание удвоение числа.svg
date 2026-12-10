@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="289" viewBox="0 0 540 289" role="img">
+<title>Диаграмма развёртывания — удвоение числа</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<rect x="25" y="36" width="477" height="225" rx="0" fill="white"/>
+<polyline points="25,36 36,25 513,25 502,36" fill="none"/>
+<polyline points="513,25 513,250 502,261" fill="none"/>
+<rect x="53" y="102" width="421" height="132" rx="0" fill="white"/>
+<polyline points="53,102 64,91 485,91 474,102" fill="none"/>
+<polyline points="485,91 485,223 474,234" fill="none"/>
+<rect x="74" y="155" width="177" height="58" rx="0" fill="white"/>
+<rect x="276" y="155" width="177" height="58" rx="0" fill="white"/>
+<text x="263.5" y="53" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«device»</text>
+<text x="263.5" y="75" text-anchor="middle" dominant-baseline="central" stroke="none">Компьютер пользователя</text>
+<text x="263.5" y="118" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«executionEnvironment»</text>
+<text x="263.5" y="139" text-anchor="middle" dominant-baseline="central" stroke="none">Python 3</text>
+<text x="162.5" y="173" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«artifact»</text>
+<text x="162.5" y="196" text-anchor="middle" dominant-baseline="central" stroke="none">main.py</text>
+<text x="364.5" y="173" text-anchor="middle" dominant-baseline="central" font-size="13" stroke="none">«artifact»</text>
+<text x="364.5" y="196" text-anchor="middle" dominant-baseline="central" stroke="none">doubler.py</text>
+</g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="626" viewBox="0 0 900 626" role="img">
+<title>ДВИ — первая лабораторная по программированию</title>
+<defs>
+<marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 5.5 1 10" fill="none" stroke="#222" stroke-width="1.4"/></marker>
+<marker id="filled" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 5 0 10Z" fill="#222"/></marker>
+<marker id="triangle" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L13 7 1 13Z" fill="white" stroke="#222" stroke-width="1.4"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(0 -70)" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#222" stroke="#222" stroke-width="1.4">
+<circle cx="85" cy="312" r="8" fill="white"/>
+<polyline points="85,320 85,351" fill="none"/>
+<polyline points="71,330 99,330" fill="none"/>
+<polyline points="72,368 85,351 98,368" fill="none"/>
+<circle cx="85" cy="592" r="8" fill="white"/>
+<polyline points="85,600 85,631" fill="none"/>
+<polyline points="71,610 99,610" fill="none"/>
+<polyline points="72,648 85,631 98,648" fill="none"/>
+<polyline points="100,330 210,330" fill="none"/>
+<polyline points="100,610 210,610" fill="none"/>
+<polyline points="370.83,295.11 633,122" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="122" rx="119.0" ry="28.0" fill="white"/>
+<polyline points="387.73,299.45 633,192" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="192" rx="119.0" ry="28.0" fill="white"/>
+<polyline points="411.31,309.86 633,262" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="262" rx="119.0" ry="28.0" fill="white"/>
+<polyline points="425.98,330.69 633,332" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="332" rx="119.0" ry="28.0" fill="white"/>
+<polyline points="409.91,351.01 633,402" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="402" rx="119.0" ry="28.0" fill="white"/>
+<polyline points="386.56,360.91 633,472" fill="none" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<ellipse cx="752" cy="472" rx="119.0" ry="28.0" fill="white"/>
+<ellipse cx="318" cy="330" rx="108.0" ry="40.0" fill="white"/>
+<ellipse cx="318" cy="610" rx="108.0" ry="31.0" fill="white"/>
+<text x="85" y="385.0" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Студент</text>
+<text x="85" y="665.0" text-anchor="middle" dominant-baseline="central" font-size="14" stroke="none">Преподаватель</text>
+<text x="553" y="164.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="122.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Установить Anaconda</text>
+<text x="553" y="216.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="192.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Установить PyCharm</text>
+<text x="553" y="268.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="262.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Создать проект</text>
+<text x="553" y="320.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="323.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Выбрать интерпретатор</text>
+<text x="752" y="341.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">из Anaconda</text>
+<text x="553" y="373.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="402.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Проверить Python в консоли</text>
+<text x="553" y="425.0" text-anchor="middle" dominant-baseline="central" font-size="13" paint-order="stroke" stroke="white" stroke-width="5" stroke-linejoin="round">«include»</text>
+<text x="752" y="472.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Предъявить результат</text>
+<text x="318" y="321.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Выполнить</text>
+<text x="318" y="339.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">лабораторную</text>
+<text x="318" y="610.0" text-anchor="middle" dominant-baseline="central" font-size="15" stroke="none">Проверить работу</text>
+</g>
+</svg>
